@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zanzibar Hotels | SAMBONI TOURS AND SAFARI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-page="hotels" data-context="HOTELS">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero__media" src="assets/images/editorial/stay-luxury-resort.jpg" alt="Zanzibar Luxury Oceanfront Hotels" />
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="eyebrow">9 HAND-PICKED PROPERTIES</span>
+          <h1 class="display-title page-hero__title">ZANZIBAR HOTELS</h1>
+          <p class="lead-copy">Oceanfront sanctuaries and historic Stone Town boutique hotels curated for effortless comfort.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-pills" id="hotelsFilterPills">
+            <button type="button" class="filter-pill is-active" data-region="all">All Regions (9)</button>
+            <button type="button" class="filter-pill" data-region="stonetown">Stone Town</button>
+            <button type="button" class="filter-pill" data-region="michamvi">Michamvi</button>
+            <button type="button" class="filter-pill" data-region="nungwi">Nungwi</button>
+            <button type="button" class="filter-pill" data-region="matemwe">Matemwe</button>
+            <button type="button" class="filter-pill" data-region="pwani">Pwani-Mchangani</button>
+          </div>
+          <a href="houses.html" class="pill-btn pill-btn--ghost pill-btn--sm">View Private Villas</a>
+        </div>
+
+        <div class="cards-grid" id="hotelsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

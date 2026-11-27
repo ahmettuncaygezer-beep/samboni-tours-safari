@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guest Reviews | SAMBONI TOURS AND SAFARI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-page="reviews" data-context="REVIEWS">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero__media" src="assets/images/editorial/service-swahili-dining.jpg" alt="Candlelit Zanzibar Guest Hospitality" />
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="eyebrow">GUEST STORIES</span>
+          <h1 class="display-title page-hero__title">ENJOY WITH US &bull; REVIEWS</h1>
+          <p class="lead-copy">Read authentic reflections from guests who traveled across Zanzibar and Tanzania with Samboni, or share your own experience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="concierge-grid">
+          <div>
+            <span class="eyebrow">VERIFIED GUEST FEEDBACK</span>
+            <h2 class="display-title" style="font-size:2.4rem;margin:0.5rem 0 1.5rem;">WHAT OUR GUESTS SAY</h2>
+            <div style="display:flex;flex-direction:column;gap:1.15rem;" id="reviewsList"></div>
+          </div>
+
+          <form class="luxury-form" id="reviewForm">
+            <span class="eyebrow">SHARE YOUR TRIP</span>
+            <h2 class="display-title" style="font-size:2rem;">LEAVE A REVIEW</h2>
+
+            <div class="field-group">
+              <label for="revName">Full Name *</label>
+              <input id="revName" name="fullname" type="text" required placeholder="e.g. Amina Juma" />
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="revEmail">Email *</label>
+                <input id="revEmail" name="email" type="email" required placeholder="you@example.com" />
+              </div>
+              <div class="field-group">
+                <label for="revRate">Rating</label>
+                <select id="revRate" name="rate">
+                  <option value="5">5 Stars — Extraordinary</option>
+                  <option value="4">4 Stars — Very Good</option>
+                  <option value="3">3 Stars — Good</option>
+                  <option value="2">2 Stars — Fair</option>
+                  <option value="1">1 Star — Needs Care</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="revTour">Tour / Package Experienced</label>
+              <input id="revTour" name="tour_name_review" type="text" placeholder="e.g. Safari Blue, Serengeti Safari" />
+            </div>
+
+            <div class="field-group">
+              <label for="revMessage">Your Review *</label>
+              <textarea id="revMessage" name="com_message" rows="4" required placeholder="Tell fellow travelers about your guide, itinerary, and favorite moments..."></textarea>
+            </div>
+
+            <button type="submit" class="pill-btn pill-btn--gold">Publish Review</button>
+            <div class="form-status" id="reviewStatus" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

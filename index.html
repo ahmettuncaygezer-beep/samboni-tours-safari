@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAMBONI TOURS AND SAFARI — Zanzibar &amp; Tanzania Luxury Expeditions</title>
+  <meta name="description" content="Samboni Tours and Safari curates unforgettable Zanzibar marine adventures, Serengeti &amp; Ngorongoro wildlife safaris, Kilimanjaro climbs, boutique hotels, villas, and VIP car hire." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body data-page="home">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <!-- ===================================================================
+         1. HERO MOSAIC & EMBLEM REVEAL
+         =================================================================== -->
+    <section class="hero-mosaic" aria-label="Samboni Hero Showcase">
+      <div class="hero-mosaic__stage">
+        <div class="hero-mosaic__grid" id="heroMosaicGrid">
+          <div class="hero-mosaic__col hero-mosaic__col--1">
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/hero-serengeti-safari.jpg" alt="Serengeti 4x4 Sunset Safari" />
+            </div>
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/service-spice-farm.jpg" alt="Zanzibar Spice Island Harvest" />
+            </div>
+          </div>
+
+          <div class="hero-mosaic__col hero-mosaic__col--2">
+            <div class="hero-mosaic__tile">
+              <video muted playsinline autoplay loop preload="auto" poster="assets/videos/hero-savanna-loop-poster.jpg">
+                <source src="assets/videos/hero-savanna-loop.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/service-mnemba-reef.jpg" alt="Mnemba Coral Reef &amp; Sea Turtle" />
+            </div>
+          </div>
+
+          <div class="hero-mosaic__col hero-mosaic__col--3">
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/hero-zanzibar-dhow.jpg" alt="Zanzibar Traditional Dhow at Sunset" />
+            </div>
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/dest-ngorongoro-crater.jpg" alt="Ngorongoro Volcanic Caldera" />
+            </div>
+          </div>
+
+          <div class="hero-mosaic__col hero-mosaic__col--4">
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/dest-kilimanjaro-peak.jpg" alt="Mount Kilimanjaro &amp; Elephants" />
+            </div>
+            <div class="hero-mosaic__tile">
+              <img src="assets/images/editorial/stay-luxury-resort.jpg" alt="Zanzibar Oceanfront Luxury Resort" />
+            </div>
+          </div>
+          <div class="hero-mosaic__overlay" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-mosaic__emblem">
+          <img class="hero-mosaic__crest" src="assets/images/samboni/logo.jpg" alt="Samboni Crest" />
+          <div class="hero-mosaic__kicker">Welcome to Zanzibar &amp; Tanzania</div>
+          <h1 class="hero-mosaic__title">SAMBONI<br />TOURS &amp; SAFARI</h1>
+          <p class="hero-mosaic__sub">From Tropical Islands to Wild Safaris &mdash; Discover Tanzania Your Way</p>
+        </div>
+      </div>
+
+      <div class="hero-mosaic__anchor">
+        <div class="hero-mosaic__meta-left">KISAUNI, ZANZIBAR &bull; TANZANIA</div>
+        <div class="hero-mosaic__cta-wrap">
+          <a href="packages.html" class="pill-btn pill-btn--gold">Explore Signature Journeys</a>
+          <svg class="hero-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+        <div class="hero-mosaic__meta-right">ZANZIBAR &bull; SERENGETI &bull; KILIMANJARO</div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. PINNED SCROLLTRIGGER CANVAS SCRUBBER + SHOWREEL + PORTRAIT REELS
+         =================================================================== -->
+    <section class="canvas-scrubber-section" id="serengetiScrubSection" aria-label="Scroll-Controlled Safari Film">
+      <div class="canvas-scrub-track" id="serengetiScrubTrack">
+        <div class="canvas-pin-wrap" id="serengetiPinWrap">
+          <canvas class="scrub-canvas" id="serengetiScrubCanvas" aria-label="Ngorongoro Elephants Scroll Scene"></canvas>
+          <div class="canvas-pin-vignette" aria-hidden="true"></div>
+          <div class="canvas-pin-hud">
+            <div>
+              <span class="eyebrow">SCROLL TO SCRUB &bull; NGORONGORO &amp; SERENGETI</span>
+              <h2 class="display-title">EVERY FRAME<br />UNTAMED.</h2>
+            </div>
+            <div class="scrub-indicator">
+              <span>Timeline Scrub</span>
+              <div class="scrub-indicator__bar"><div class="scrub-indicator__fill" id="serengetiScrubFill"></div></div>
+              <span class="scrub-indicator__pct" id="serengetiScrubPct">0%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="showreel-float-wrap">
+        <div class="showreel-card" data-reveal>
+          <div class="showreel-card__media">
+            <video muted playsinline autoplay loop preload="auto" poster="assets/videos/showreel-full-poster.jpg">
+              <source src="assets/videos/showreel-full.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="showreel-card__body">
+            <span class="eyebrow">SAMBONI FIELD CINEMA</span>
+            <h3 class="display-title">THE SAMBONI<br />SHOWREEL</h3>
+            <p class="body-copy">Discover Zanzibar Island and the wild heart of Tanzania with bespoke journeys crafted by two friends and a father united by a lifelong love of exploration and conservation.</p>
+            <div>
+              <a href="about.html" class="pill-btn pill-btn--ivory pill-btn--sm">Our Founding Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait-reels">
+        <div class="container">
+          <div class="portrait-reels__head">
+            <div>
+              <span class="eyebrow">LOOPING FIELD REELS</span>
+              <h2 class="display-title">MOTION FROM THE WILD</h2>
+            </div>
+            <a href="services.html" class="pill-btn pill-btn--ghost pill-btn--sm">Explore All 18 Tours</a>
+          </div>
+
+          <div class="portrait-reels__track">
+            <article class="reel-card">
+              <video muted playsinline autoplay loop preload="auto" poster="assets/videos/reel-serengeti-poster.jpg">
+                <source src="assets/videos/reel-serengeti.mp4" type="video/mp4" />
+              </video>
+              <div class="reel-card__scrim"></div>
+              <div class="reel-card__info">
+                <span>REEL 01 &bull; NORTHERN CIRCUIT</span>
+                <h3>Serengeti<br />Lions</h3>
+              </div>
+            </article>
+
+            <article class="reel-card">
+              <video muted playsinline autoplay loop preload="auto" poster="assets/videos/reel-zanzibar-poster.jpg">
+                <source src="assets/videos/reel-zanzibar.mp4" type="video/mp4" />
+              </video>
+              <div class="reel-card__scrim"></div>
+              <div class="reel-card__info">
+                <span>REEL 02 &bull; INDIAN OCEAN</span>
+                <h3>Zanzibar<br />Coastline</h3>
+              </div>
+            </article>
+
+            <article class="reel-card">
+              <video muted playsinline autoplay loop preload="auto" poster="assets/videos/reel-ngorongoro-poster.jpg">
+                <source src="assets/videos/reel-ngorongoro.mp4" type="video/mp4" />
+              </video>
+              <div class="reel-card__scrim"></div>
+              <div class="reel-card__info">
+                <span>REEL 03 &bull; VOLCANIC CALDERA</span>
+                <h3>Ngorongoro<br />Elephants</h3>
+              </div>
+            </article>
+
+            <article class="reel-card">
+              <video muted playsinline autoplay loop preload="auto" poster="assets/videos/reel-marine-poster.jpg">
+                <source src="assets/videos/reel-marine.mp4" type="video/mp4" />
+              </video>
+              <div class="reel-card__scrim"></div>
+              <div class="reel-card__info">
+                <span>REEL 04 &bull; CORAL ATOLL</span>
+                <h3>Mnemba<br />Coral Reefs</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. EDITORIAL GRADIENT MANIFESTO
+         =================================================================== -->
+    <section class="manifesto-section" aria-label="Samboni Philosophy">
+      <img class="manifesto-section__bg" src="assets/images/editorial/hero-zanzibar-dhow.jpg" alt="" loading="lazy" />
+      <div class="manifesto-section__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="manifesto-section__inner" data-reveal>
+          <span class="eyebrow">OUR MISSION &amp; SUSTAINABILITY</span>
+          <h2 class="manifesto-section__headline gradient-text">WHERE THE INDIAN OCEAN MEETS THE SAVANNA.</h2>
+          <p class="manifesto-section__lead">We curate extraordinary, eco-friendly safari adventures and island voyages that honor wildlife conservation, local communities, and unforgettable guest hospitality.</p>
+          <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
+            <a href="about.html" class="pill-btn pill-btn--gold">Read Our 10 Core Values</a>
+            <a href="contact.html" class="pill-btn pill-btn--ghost">Speak With a Local Advisor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PINNED EDITORIAL SPLIT + ASYMMETRIC BENTO GRID (0px CORNERS)
+         =================================================================== -->
+    <section class="editorial-split" aria-label="Signature Experiences">
+      <div class="container">
+        <div class="editorial-split__grid">
+          <div class="editorial-split__sticky">
+            <span class="eyebrow">18 CURATED EXPEDITIONS</span>
+            <h2 class="display-title">SIGNATURE<br />EXPERIENCES</h2>
+            <p class="editorial-split__quote">From rare red colobus canopies in Jozani Forest to 4,000 lions across the Serengeti plains.</p>
+            <p class="body-copy">Sail Menai Bay aboard a handcrafted wooden dhow on Safari Blue, dine on Nakupenda's vanishing sandbank, walk organic spice estates, descend into Ngorongoro Crater, or summit Mount Kilimanjaro at 5,895 meters.</p>
+            <div style="display:flex;gap:0.85rem;flex-wrap:wrap;margin-top:0.5rem;">
+              <a href="services.html" class="pill-btn pill-btn--gold">Browse All 18 Services</a>
+              <a href="gallery.html" class="pill-btn pill-btn--ghost">Full Gallery</a>
+            </div>
+          </div>
+
+          <div class="editorial-bento" id="homeEditorialBento"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. COLOR-SHIFTING POSTCARDS -> HORIZONTAL CHAPTER DIALOGS
+         =================================================================== -->
+    <section class="postcards-zone" id="postcardsZone" aria-label="Regional Destination Chapters">
+      <div class="container">
+        <div class="postcards-zone__intro" data-reveal>
+          <span class="eyebrow">INTERACTIVE REGIONAL CHAPTERS</span>
+          <h2 class="display-title">POSTCARDS FROM<br />EAST AFRICA</h2>
+          <p class="body-copy">Scroll as the horizon shifts across Tanzania's iconic landscapes—and open any postcard to step inside its horizontal-scrolling editorial chapter.</p>
+        </div>
+
+        <div class="postcard-stack">
+          <article class="postcard-row" data-theme-color="#142334" data-theme-color-light="#e4eef1" data-reveal>
+            <div class="postcard-frame">
+              <div class="postcard-frame__photo">
+                <img src="assets/images/editorial/hero-zanzibar-dhow.jpg" alt="Zanzibar Archipelago Postcard" loading="lazy" />
+                <span class="postcard-frame__stamp">ZANZIBAR ARCHIPELAGO</span>
+              </div>
+              <div class="postcard-frame__foot">
+                <span>Stone Town &bull; Menai Bay &bull; Mnemba</span>
+                <span>06&deg;10&prime;S 39&deg;12&prime;E</span>
+              </div>
+            </div>
+            <div class="postcard-copy">
+              <span class="eyebrow">CHAPTER 01 &bull; SPICE ISLAND</span>
+              <h3 class="display-title">ZANZIBAR</h3>
+              <p class="lead-copy">Carved coral-stone alleys, emerald mangrove lagoons, and white sandbanks rising from turquoise tides.</p>
+              <p class="body-copy">Discover Jozani Forest, Prison Island giant tortoises, Safari Blue dhow voyages, spice plantations, and Stone Town heritage.</p>
+              <button type="button" class="pill-btn pill-btn--gold" data-open-chapter="zanzibar">Explore Zanzibar Chapter &rarr;</button>
+            </div>
+          </article>
+
+          <article class="postcard-row" data-theme-color="#362519" data-theme-color-light="#f3e7d8" data-reveal>
+            <div class="postcard-frame">
+              <div class="postcard-frame__photo">
+                <img src="assets/images/editorial/hero-serengeti-safari.jpg" alt="Serengeti Plains Postcard" loading="lazy" />
+                <span class="postcard-frame__stamp">NORTHERN CIRCUIT</span>
+              </div>
+              <div class="postcard-frame__foot">
+                <span>Serengeti &bull; Tarangire &bull; Lake Eyasi</span>
+                <span>02&deg;20&prime;S 34&deg;50&prime;E</span>
+              </div>
+            </div>
+            <div class="postcard-copy">
+              <span class="eyebrow">CHAPTER 02 &bull; ENDLESS PLAINS</span>
+              <h3 class="display-title">SERENGETI</h3>
+              <p class="lead-copy">Two million wildebeest and zebra, 4,000 lions, and golden acacia horizons stretched to infinity.</p>
+              <p class="body-copy">Track big cats in private 4x4 cruisers, soar at sunrise by hot-air balloon, walk under Tarangire baobabs, and meet the Hadzabe.</p>
+              <button type="button" class="pill-btn pill-btn--gold" data-open-chapter="serengeti">Explore Serengeti Chapter &rarr;</button>
+            </div>
+          </article>
+
+          <article class="postcard-row" data-theme-color="#1c312a" data-theme-color-light="#e3ece6" data-reveal>
+            <div class="postcard-frame">
+              <div class="postcard-frame__photo">
+                <img src="assets/images/editorial/dest-ngorongoro-crater.jpg" alt="Ngorongoro Crater and Kilimanjaro Postcard" loading="lazy" />
+                <span class="postcard-frame__stamp">CALDERA &amp; SUMMIT</span>
+              </div>
+              <div class="postcard-frame__foot">
+                <span>Ngorongoro &bull; Olduvai &bull; Kilimanjaro</span>
+                <span>03&deg;10&prime;S 35&deg;35&prime;E</span>
+              </div>
+            </div>
+            <div class="postcard-copy">
+              <span class="eyebrow">CHAPTER 03 &bull; CRATER &amp; PEAK</span>
+              <h3 class="display-title">NGORONGORO &amp; KILIMANJARO</h3>
+              <p class="lead-copy">From 25,000 mammals thriving inside Earth's largest unbroken caldera to Africa's 5,895m snowy crown.</p>
+              <p class="body-copy">Experience Ngorongoro Crater, Olduvai Gorge, Lake Manyara's tree-climbing lions, and guided Kilimanjaro summit routes.</p>
+              <button type="button" class="pill-btn pill-btn--gold" data-open-chapter="ngorongoro">Explore Crater &amp; Peak &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. COASTAL CANVAS SCRUBBER + FLOATING PACKAGE FEATURE CARDS
+         =================================================================== -->
+    <section class="packages-showcase" id="packagesShowcaseSection" aria-label="Curated Packages">
+      <div class="coastal-sticky-backdrop">
+        <canvas class="scrub-canvas" id="zanzibarScrubCanvas" aria-label="Zanzibar Sunset Ocean Scroll Scene"></canvas>
+        <div class="canvas-pin-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="packages-glide-layer">
+        <div class="container">
+          <div class="packages-glide-header" data-reveal>
+            <span class="eyebrow">10 SIGNATURE PACKAGES</span>
+            <h2 class="display-title">DISCOVER TANZANIA<br />YOUR WAY</h2>
+            <p class="body-copy">From 2-day coastal yoga &amp; dhow retreats to 5-day archipelago adventures and tailor-made multi-park wildlife safaris.</p>
+          </div>
+
+          <div class="package-float-list" id="homePackageCards"></div>
+
+          <div style="text-align:center;margin-top:3.5rem;">
+            <a href="packages.html" class="pill-btn pill-btn--ivory">View All 10 Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. PULL-QUOTE INTERLUDE + WHY SAMBONI & WHY ZANZIBAR
+         =================================================================== -->
+    <section class="quote-interlude" aria-label="Hospitality Statement">
+      <div class="container" data-reveal>
+        <blockquote>&ldquo;TRAVEL SHOULD CONSERVE OUR WILDLIFE, UPLIFT LOCAL COMMUNITIES, AND STAY WITH YOU FOREVER.&rdquo;</blockquote>
+        <cite>SAMBONI TOURS AND SAFARI &bull; FOUNDED BY FRIENDS &amp; FAMILY</cite>
+      </div>
+    </section>
+
+    <section class="pillars-section" aria-label="Why Choose Samboni and Why Zanzibar">
+      <div class="container">
+        <div class="pillars-block">
+          <div class="pillars-head">
+            <div>
+              <span class="eyebrow">THE SAMBONI STANDARD</span>
+              <h2 class="display-title">WHY CHOOSE US</h2>
+            </div>
+            <a href="about.html" class="pill-btn pill-btn--ghost pill-btn--sm">Meet Our Leadership</a>
+          </div>
+          <div class="pillars-grid" id="homeWhyChooseUs"></div>
+        </div>
+
+        <div class="pillars-block">
+          <div class="pillars-head">
+            <div>
+              <span class="eyebrow">THE SPICE ISLAND</span>
+              <h2 class="display-title">WHY ZANZIBAR</h2>
+            </div>
+            <a href="events.html" class="pill-btn pill-btn--ghost pill-btn--sm">Island Special Offers</a>
+          </div>
+          <div class="pillars-grid" id="homeWhyZanzibar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. BEYOND THE SAFARI — HOTELS, PRIVATE VILLAS, VIP FLEET & OFFERS
+         =================================================================== -->
+    <section class="beyond-section" aria-label="Hotels, Private Villas, Car Hire and Special Offers">
+      <div class="container">
+        <span class="eyebrow">STAYS, FLEET &amp; ISLAND CULTURE</span>
+        <h2 class="display-title" style="font-size:clamp(2.3rem,4.6vw,4rem);margin-top:0.5rem;">BEYOND THE SAFARI</h2>
+
+        <div class="beyond-grid">
+          <article class="beyond-card" data-reveal>
+            <div class="beyond-card__img">
+              <img src="assets/images/editorial/stay-luxury-resort.jpg" alt="Zanzibar Boutique Resorts and Private Villas" loading="lazy" />
+            </div>
+            <div class="beyond-card__body">
+              <div>
+                <span class="eyebrow">9 HOTELS &bull; 3 PRIVATE VILLAS</span>
+                <h3 class="display-title" style="margin-top:0.5rem;">CURATED STAYS</h3>
+                <p class="body-copy" style="margin-top:0.65rem;">From Park Hyatt &amp; Emerson Spice in Stone Town to Michamvi Sunset Bay, Upendo, Aman Bungalow, and private villas in Nungwi, Jambiani &amp; Kiwengwa.</p>
+              </div>
+              <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                <a href="hotels.html" class="pill-btn pill-btn--gold pill-btn--sm">9 Hotels</a>
+                <a href="houses.html" class="pill-btn pill-btn--ghost pill-btn--sm">3 Villas</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="beyond-card" data-reveal>
+            <div class="beyond-card__img">
+              <img src="assets/images/editorial/fleet-landcruiser-prado.jpg" alt="VIP Car Hire Zanzibar" loading="lazy" />
+            </div>
+            <div class="beyond-card__body">
+              <div>
+                <span class="eyebrow">EXECUTIVE TRANSFERS &amp; HIRE</span>
+                <h3 class="display-title" style="margin-top:0.5rem;">VIP CAR HIRE</h3>
+                <p class="body-copy" style="margin-top:0.65rem;">Travel seamlessly across Zanzibar with our climate-controlled Toyota Land Cruiser Prado 4x4, spacious 7-seat Toyota Noah MPV, and private chauffeur fleet.</p>
+              </div>
+              <div>
+                <a href="cars.html" class="pill-btn pill-btn--gold pill-btn--sm">Explore Fleet</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="beyond-card" data-reveal>
+            <div class="beyond-card__img">
+              <img src="assets/images/editorial/event-sauti-busara.jpg" alt="Sauti Za Busara &amp; Zanzibar Special Offers" loading="lazy" />
+            </div>
+            <div class="beyond-card__body">
+              <div>
+                <span class="eyebrow">8 ISLAND EXPERIENCES</span>
+                <h3 class="display-title" style="margin-top:0.5rem;">SPECIAL OFFERS</h3>
+                <p class="body-copy" style="margin-top:0.65rem;">Sauti Za Busara live music in Stone Town, Mama of Zanzibar Swahili cooking, Paje parasailing &amp; jet skiing, sunset horseback riding, and coastal cycling.</p>
+              </div>
+              <div>
+                <a href="events.html" class="pill-btn pill-btn--gold pill-btn--sm">View 8 Offers</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. AUTHENTIC GUEST REVIEWS STRIP
+         =================================================================== -->
+    <section class="reviews-strip" aria-label="Guest Reviews">
+      <div class="container">
+        <div class="pillars-head">
+          <div>
+            <span class="eyebrow">VERIFIED GUEST VOICES</span>
+            <h2 class="display-title">GUEST REVIEWS</h2>
+          </div>
+          <a href="reviews.html" class="pill-btn pill-btn--ivory pill-btn--sm">Read &amp; Leave a Review</a>
+        </div>
+        <div class="reviews-strip__grid" id="homeReviewsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- HORIZONTAL-SCROLL REGIONAL CHAPTER DIALOG -->
+  <div class="chapter-dialog" id="chapterDialog" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Destination Regional Chapter">
+    <div class="chapter-dialog__watermark" id="chapterWatermark" aria-hidden="true"></div>
+    <div class="chapter-dialog__bar">
+      <button type="button" class="chapter-back-pill" id="chapterBackBtn">&larr; Back to Overview</button>
+      <div class="chapter-nav-arrows">
+        <button type="button" class="chapter-arrow-btn" id="chapterPrevBtn" aria-label="Scroll Chapter Left">&larr;</button>
+        <button type="button" class="chapter-arrow-btn" id="chapterNextBtn" aria-label="Scroll Chapter Right">&rarr;</button>
+      </div>
+    </div>
+    <div class="chapter-scroller" id="chapterScroller"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/home-scroll.js"></script>
+</body>
+</html>

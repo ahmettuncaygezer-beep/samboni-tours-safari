@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; VIP Booking Desk | SAMBONI TOURS AND SAFARI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-page="contact" data-context="CONCIERGE &amp; BOOK">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <img class="page-hero__media" src="assets/images/editorial/hero-serengeti-safari.jpg" alt="Samboni VIP Safari Concierge" />
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="eyebrow">KISAUNI, ZANZIBAR &bull; DIRECT CONCIERGE</span>
+          <h1 class="display-title page-hero__title">PLAN &amp; RESERVE YOUR JOURNEY</h1>
+          <p class="lead-copy">Craft your bespoke Zanzibar island escape or Tanzanian wildlife safari with our dedicated local travel advisors.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="concierge-grid">
+          <form class="luxury-form vip-concierge-form" id="conciergeForm" novalidate>
+            <div class="vip-form-head">
+              <div>
+                <span class="eyebrow">VIP CONCIERGE BUILDER</span>
+                <h2 class="display-title" style="font-size:clamp(1.9rem,3.5vw,2.5rem);margin-top:0.35rem;">DESIGN YOUR EXPEDITION</h2>
+              </div>
+              <span class="vip-live-badge"><span class="vip-live-dot" aria-hidden="true"></span>Instant Preview</span>
+            </div>
+
+            <!-- Live Selected Journey Preview -->
+            <div class="journey-preview-card" id="journeyPreviewCard">
+              <img class="journey-preview-card__thumb" id="previewThumb" src="assets/images/editorial/pkg-sunrise-yoga.jpg" alt="Selected Journey" />
+              <div class="journey-preview-card__info">
+                <span class="journey-preview-card__kicker" id="previewCategoryLabel">SIGNATURE PACKAGE</span>
+                <strong class="journey-preview-card__title" id="previewTitle">Sunrise &amp; Sunset Retreat</strong>
+                <span class="journey-preview-card__meta" id="previewMeta">Flexible Dates &bull; 2 Travelers</span>
+              </div>
+            </div>
+
+            <!-- Step 1: Visual Category Cards -->
+            <div class="field-group">
+              <label>1. Choose Experience Category</label>
+              <input type="hidden" id="inquiryType" name="inquiryType" value="package" />
+              <div class="cat-pills-grid" id="conciergeCategoryGrid" role="radiogroup" aria-label="Experience Category">
+                <button type="button" class="cat-pill-card is-active" data-type="package">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#10022;</span>
+                  <span>Packages</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="service">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#9788;</span>
+                  <span>Tours &amp; Safaris</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="hotel">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#8962;</span>
+                  <span>Hotels</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="house">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#9670;</span>
+                  <span>Private Villas</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="car">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#9656;</span>
+                  <span>VIP Car Hire</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="event">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#9733;</span>
+                  <span>Special Offers</span>
+                </button>
+                <button type="button" class="cat-pill-card" data-type="general">
+                  <span class="cat-pill-card__icon" aria-hidden="true">&#9998;</span>
+                  <span>Custom Advice</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2: Custom Searchable Thumbnail Experience Picker -->
+            <div class="field-group">
+              <label>2. Select Tour, Stay, or Vehicle</label>
+              <input type="hidden" id="selectedExperience" name="selectedExperience" value="" />
+              <div class="vip-picker" id="vipExperiencePicker">
+                <button type="button" class="vip-picker__trigger" id="vipPickerTrigger" aria-expanded="false" aria-haspopup="listbox">
+                  <img class="vip-picker__thumb" id="vipPickerThumb" src="assets/images/editorial/pkg-sunrise-yoga.jpg" alt="" />
+                  <div class="vip-picker__text">
+                    <strong id="vipPickerTitle">Sunrise &amp; Sunset Retreat</strong>
+                    <span id="vipPickerSub">2 Days &bull; Zanzibar</span>
+                  </div>
+                  <span class="vip-picker__chevron" aria-hidden="true">&#9662;</span>
+                </button>
+
+                <div class="vip-picker__popover" id="vipPickerPopover" hidden>
+                  <div class="vip-picker__search-wrap">
+                    <input type="search" class="vip-picker__search" id="vipPickerSearch" placeholder="Search safari, island tour, hotel, vehicle..." aria-label="Filter experiences" />
+                  </div>
+                  <div class="vip-picker__list" id="vipPickerList" role="listbox"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Custom Dark-Gold Interactive Date-Range Picker & Traveler Stepper -->
+            <div class="form-row-2">
+              <div class="field-group">
+                <label>3. Travel Dates</label>
+                <input type="hidden" id="bkStart" name="startDate" value="" />
+                <input type="hidden" id="bkEnd" name="endDate" value="" />
+                <div class="vip-date-picker" id="vipDatePicker">
+                  <button type="button" class="vip-date-trigger" id="vipDateTrigger" aria-expanded="false">
+                    <div class="vip-date-trigger__col">
+                      <small>ARRIVAL</small>
+                      <strong id="vipStartDisplay">Flexible</strong>
+                    </div>
+                    <span class="vip-date-trigger__sep">&rarr;</span>
+                    <div class="vip-date-trigger__col">
+                      <small>DEPARTURE</small>
+                      <strong id="vipEndDisplay">Open</strong>
+                    </div>
+                    <span class="vip-date-badge" id="vipNightsBadge">Flexible</span>
+                  </button>
+
+                  <div class="vip-cal-popover" id="vipCalPopover" hidden>
+                    <div class="vip-cal-presets">
+                      <button type="button" class="vip-cal-preset is-active" data-preset="flex">Flexible Dates</button>
+                      <button type="button" class="vip-cal-preset" data-preset="3">3 Nights</button>
+                      <button type="button" class="vip-cal-preset" data-preset="5">5 Nights</button>
+                      <button type="button" class="vip-cal-preset" data-preset="7">7 Nights</button>
+                    </div>
+                    <div class="vip-cal-header">
+                      <button type="button" class="vip-cal-nav" id="vipCalPrev" aria-label="Previous Month">&lsaquo;</button>
+                      <strong id="vipCalMonthLabel">December 2026</strong>
+                      <button type="button" class="vip-cal-nav" id="vipCalNext" aria-label="Next Month">&rsaquo;</button>
+                    </div>
+                    <div class="vip-cal-weekdays">
+                      <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+                    </div>
+                    <div class="vip-cal-grid" id="vipCalGrid"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label>4. Travelers</label>
+                <input type="hidden" id="bkGuests" name="guests" value="2" />
+                <div class="vip-stepper">
+                  <button type="button" class="vip-stepper__btn" id="guestMinusBtn" aria-label="Decrease travelers">&minus;</button>
+                  <div class="vip-stepper__val">
+                    <strong id="guestCountDisplay">2</strong>
+                    <span>Travelers</span>
+                  </div>
+                  <button type="button" class="vip-stepper__btn" id="guestPlusBtn" aria-label="Increase travelers">+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Travel Style Multi-Select Chips -->
+            <div class="field-group">
+              <label>Preferred Experience Style (Optional)</label>
+              <div class="vip-style-chips" id="vipStyleChips">
+                <button type="button" class="vip-style-chip" data-style="Private &amp; VIP">Private &amp; VIP</button>
+                <button type="button" class="vip-style-chip" data-style="Honeymoon">Honeymoon</button>
+                <button type="button" class="vip-style-chip" data-style="Family">Family Friendly</button>
+                <button type="button" class="vip-style-chip" data-style="Hot-Air Balloon">Hot-Air Balloon</button>
+                <button type="button" class="vip-style-chip" data-style="Airport Transfer">Airport Pickup</button>
+              </div>
+            </div>
+
+            <!-- Step 5: Guest Details -->
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="bkName">Full Name *</label>
+                <input id="bkName" name="fullname" type="text" required placeholder="Your full name" />
+              </div>
+              <div class="field-group">
+                <label for="bkEmail">Email Address *</label>
+                <input id="bkEmail" name="email" type="email" required placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="bkContact">Phone / WhatsApp *</label>
+                <input id="bkContact" name="contact" type="tel" required placeholder="+255 777 450 002" />
+              </div>
+              <div class="field-group">
+                <label for="bkCountry">Country / City</label>
+                <input id="bkCountry" name="country" type="text" placeholder="e.g. London, UK" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="bkNotes">Preferred Pace, Hotels, or Special Requests</label>
+              <textarea id="bkNotes" name="notes" rows="3" placeholder="Tell us about dietary preferences, private dhow sunset, or multi-park combinations..."></textarea>
+            </div>
+
+            <div class="vip-form-actions">
+              <button type="submit" class="pill-btn pill-btn--gold">Confirm Reservation Brief</button>
+              <button type="button" class="pill-btn pill-btn--ghost" id="sendWhatsappBtn">Send Instantly via WhatsApp</button>
+            </div>
+
+            <div class="form-status" id="bookingStatus" hidden></div>
+          </form>
+
+          <aside class="info-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;">
+              <div>
+                <span class="eyebrow">DIRECT CHANNELS</span>
+                <h2 class="display-title" style="font-size:1.95rem;margin-top:0.4rem;">SAMBONI ZANZIBAR</h2>
+              </div>
+              <span class="vip-live-badge"><span class="vip-live-dot" aria-hidden="true"></span>Desk Online</span>
+            </div>
+
+            <div class="vip-contact-cards">
+              <a href="tel:+255777450002" class="vip-contact-card">
+                <span class="contact-label">PHONE &amp; WHATSAPP</span>
+                <strong>+255 777 450 002</strong>
+              </a>
+              <a href="mailto:info@sambonitoursandsafari.com" class="vip-contact-card">
+                <span class="contact-label">EMAIL DESK</span>
+                <strong>info@sambonitoursandsafari.com</strong>
+              </a>
+              <div class="vip-contact-card">
+                <span class="contact-label">OFFICE ADDRESS</span>
+                <strong>Kisauni, Zanzibar, Tanzania</strong>
+              </div>
+            </div>
+
+            <div class="leaflet-map-box" id="zanzibarMap" aria-label="Map of Kisauni, Zanzibar"></div>
+            <p class="body-copy" style="font-size:0.84rem;">Located in Kisauni minutes from Abeid Amani Karume International Airport &amp; historic Stone Town.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

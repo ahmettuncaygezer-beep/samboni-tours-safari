@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services (18 Tours &amp; Safaris) | SAMBONI TOURS AND SAFARI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-page="services" data-context="SERVICES">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <video class="page-hero__media" muted playsinline autoplay loop preload="auto" poster="assets/videos/bento-elephants-poster.jpg">
+        <source src="assets/videos/bento-elephants.mp4" type="video/mp4" />
+      </video>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="eyebrow">18 CURATED EXPEDITIONS</span>
+          <h1 class="display-title page-hero__title">TOURS &amp; SAFARI SERVICES</h1>
+          <p class="lead-copy">Explore every Zanzibar island voyage, marine sanctuary, Tanzanian national park, cultural encounter, and Kilimanjaro ascent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="filter-pills" id="servicesFilterPills">
+            <button type="button" class="filter-pill is-active" data-cat="all">All (18)</button>
+            <button type="button" class="filter-pill" data-cat="marine">Zanzibar Marine</button>
+            <button type="button" class="filter-pill" data-cat="island">Island &amp; Culture</button>
+            <button type="button" class="filter-pill" data-cat="safari">Tanzania Safaris</button>
+            <button type="button" class="filter-pill" data-cat="mountain">Mountain &amp; Tribes</button>
+          </div>
+          <input type="search" class="search-box" id="servicesSearchInput" placeholder="Search Serengeti, Safari Blue, Jozani..." aria-label="Search services" />
+        </div>
+
+        <div class="cards-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

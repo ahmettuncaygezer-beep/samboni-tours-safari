@@ -1,0 +1,299 @@
+/* ==========================================================================
+   SAMBONI TOURS AND SAFARI — BASE STYLES & TYPOGRAPHY
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text-ivory);
+  background-color: var(--bg-obsidian);
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+body.modal-open,
+body.drawer-open,
+body.chapter-open {
+  overflow: hidden;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.container--narrow {
+  max-width: var(--container-narrow);
+}
+
+/* Editorial Typography Helpers */
+.eyebrow {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-condensed);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background: var(--accent-gold);
+  opacity: 0.7;
+}
+
+.display-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  line-height: 0.94;
+  color: var(--accent-cream);
+}
+
+.condensed-title {
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.02;
+}
+
+.gradient-text {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.serif-accent {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.lead-copy {
+  font-size: clamp(1.05rem, 1.35vw, 1.32rem);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--text-ivory);
+}
+
+.body-copy {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text-muted);
+}
+
+/* Pill Buttons (Rockstar Signature CTA) */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.85rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: transform var(--dur-fast) var(--ease-out-expo),
+              box-shadow var(--dur-fast) var(--ease-out-expo),
+              background-color var(--dur-fast) ease,
+              color var(--dur-fast) ease;
+  white-space: nowrap;
+}
+
+.pill-btn--gold {
+  background: var(--accent-gradient);
+  color: var(--btn-gold-text);
+  box-shadow: var(--cta-glow);
+}
+
+.pill-btn--gold:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 46px rgba(244, 213, 141, 0.45), 0 16px 32px rgba(0, 0, 0, 0.5);
+}
+
+.pill-btn--ivory {
+  background: var(--btn-ivory-bg);
+  color: var(--btn-ivory-text);
+}
+
+.pill-btn--ivory:hover {
+  background: var(--accent-cream);
+  transform: translateY(-2px);
+}
+
+.pill-btn--ghost {
+  background: rgba(247, 244, 236, 0.08);
+  color: var(--text-ivory);
+  border: 1px solid var(--hairline-gold);
+  backdrop-filter: blur(10px);
+}
+
+.pill-btn--ghost:hover {
+  background: rgba(244, 213, 141, 0.16);
+  border-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+.pill-btn--sm {
+  padding: 0.58rem 1.25rem;
+  font-size: 0.82rem;
+}
+
+/* Ambient Film Grain Overlay */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 90;
+  opacity: 0.032;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.8) 0.5px, transparent 0.5px);
+  background-size: 3px 3px;
+}
+
+/* Reduced Motion Mode */
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #08090d;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 213, 141, 0.28);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 213, 141, 0.5);
+}
+
+/* Smooth Theme Switch & Light Mode Polish */
+html.theme-transitioning,
+html.theme-transitioning * {
+  transition: background-color 0.32s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.32s ease !important;
+}
+
+html[data-theme="light"] .pill-btn--ivory:hover {
+  background: #332a23;
+}
+
+html[data-theme="light"] .pill-btn--ghost {
+  background: rgba(30, 24, 18, 0.04);
+  color: #1e1915;
+  border-color: rgba(158, 107, 29, 0.42);
+}
+
+html[data-theme="light"] .pill-btn--ghost:hover {
+  background: rgba(158, 107, 29, 0.12);
+  border-color: var(--accent-gold);
+}
+
+html[data-theme="light"] .film-grain {
+  opacity: 0.02;
+  background-image: radial-gradient(rgba(42, 31, 18, 0.45) 0.5px, transparent 0.5px);
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-track {
+  background: #ede5d6;
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: rgba(158, 107, 29, 0.35);
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(158, 107, 29, 0.58);
+}

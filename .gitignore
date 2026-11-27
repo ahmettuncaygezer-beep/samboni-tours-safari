@@ -1,0 +1,28 @@
+# Local development helpers & OS junk
+server.js
+start-site.bat
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+node_modules/
+
+# Unused local asset files (not rendered on the site)
+assets/images/samboni/gallery-p1-1.jpg
+assets/images/samboni/gallery-p1-2.jpg
+assets/images/samboni/gallery-p1-4.jpg
+assets/images/samboni/gallery-p1-5.jpg
+assets/images/samboni/gallery-p1-6.jpg
+assets/images/samboni/gallery-p2-1.jpg
+assets/images/samboni/gallery-p2-2.jpg
+assets/images/samboni/gallery-p2-3.jpg
+assets/images/samboni/gallery-p2-4.jpg
+assets/images/samboni/gallery-p2-6.jpg
+assets/images/samboni/hotel-aman-nungwi.jpg
+assets/images/samboni/hotel-emerson-spice.jpg
+assets/images/samboni/hotel-park-hyatt.jpg
+assets/images/samboni/service-jozani.jpg
+assets/images/samboni/service-prison-island.jpg
+assets/images/samboni/service-safari-blue.jpg
+assets/videos/bento-turquoise-cove.mp4
+assets/videos/bento-turquoise-cove-poster.jpg

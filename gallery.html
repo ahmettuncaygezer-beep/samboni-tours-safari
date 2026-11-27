@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editorial Gallery | SAMBONI TOURS AND SAFARI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>try{var t=localStorage.getItem("samboni_theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body data-page="gallery" data-context="GALLERY">
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="page-hero">
+      <video class="page-hero__media" muted playsinline autoplay loop preload="auto" poster="assets/videos/bento-flamingos-poster.jpg">
+        <source src="assets/videos/bento-flamingos.mp4" type="video/mp4" />
+      </video>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="page-hero__content">
+          <span class="eyebrow">VISUAL JOURNAL</span>
+          <h1 class="display-title page-hero__title">SAMBONI GALLERY</h1>
+          <p class="lead-copy">Curated photography and continuous looping field motion across Zanzibar, Serengeti, Ngorongoro, Tarangire, and Kilimanjaro.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="gallery-toolbar-card">
+          <div class="filter-pills" id="galleryFilterPills">
+            <button type="button" class="filter-pill is-active" data-cat="all">All Media</button>
+            <button type="button" class="filter-pill" data-cat="motion">Motion Loops</button>
+            <button type="button" class="filter-pill" data-cat="zanzibar">Zanzibar</button>
+            <button type="button" class="filter-pill" data-cat="safari">Wildlife Safaris</button>
+            <button type="button" class="filter-pill" data-cat="marine">Marine &amp; Reef</button>
+            <button type="button" class="filter-pill" data-cat="culture">Culture &amp; Stays</button>
+          </div>
+          <div class="gallery-toolbar-meta">
+            <span class="gallery-count-pill" id="galleryCountPill">Showing 24 Captures</span>
+          </div>
+        </div>
+
+        <div class="gallery-bento" id="galleryBentoGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
